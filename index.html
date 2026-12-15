@@ -438,6 +438,20 @@ a.call:hover { background: var(--ink); color: var(--paper); }
 @media (max-width: 820px) { .book-grid { grid-template-columns: 1fr 1fr; } .book { min-height: 112px; padding: 18px; } }
 .book-grid.book-single { grid-template-columns: 1fr; }
 
+/* naver booking: 객실별 버튼 · 고정 예약 버튼 */
+.btn-sage { background: var(--sage); color: var(--on-sage); }
+.btn-sage:hover { background: var(--sage-deep); }
+.room-book { justify-self: start; }
+.book-naver { background: var(--sage); color: var(--on-sage); }
+.book-naver:hover { background: var(--sage-deep); }
+.fab-book { position: fixed; right: clamp(16px, 3vw, 32px); bottom: calc(clamp(16px, 3vw, 32px) + env(safe-area-inset-bottom)); z-index: 60; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 24px; background: var(--sage); color: var(--on-sage); font-size: 15px; font-weight: 600; text-decoration: none; border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,.22); transition: background .2s, opacity .25s, transform .25s; }
+.fab-book:hover { background: var(--sage-deep); }
+.fab-book.is-hidden { opacity: 0; transform: translateY(12px); pointer-events: none; }
+@media (max-width: 820px) {
+  .fab-book { left: 0; right: 0; bottom: 0; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); border-radius: 0; box-shadow: 0 -4px 16px rgba(0,0,0,.14); }
+  .footer { padding-bottom: calc(48px + 56px + env(safe-area-inset-bottom)); }
+}
+
 /* footer */
 .footer { background: var(--ink); color: var(--paper); padding-block: 64px 48px; }
 .foot { display: grid; grid-template-columns: auto 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
@@ -675,6 +689,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
           <p>꼭 필요한 것을 단정하게 갖춘 기본 객실. 넉넉한 침대와 작은 라운지 체어에서 하루를 정리하기 좋습니다.</p>
           <dl class="spec"><dt>침대</dt><dd>킹사이즈 시몬스 더블 1</dd><dt>인원</dt><dd>최대 2명</dd></dl>
           <ul class="amen"><li>냉·난방기</li><li>스타일러</li><li>헤어드라이어</li><li>전기포트</li><li>사이드테이블</li><li>통합 OTT</li><li>웰컴드링크</li></ul>
+          <a class="btn btn-sage room-book" data-book data-room="de" href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer" aria-label="디럭스 에센셜 네이버 예약하기">이 객실 예약하기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -690,6 +705,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
           <p>객실 안에서 편백나무 건식 사우나를 즐길 수 있는 시그니처 객실. 긴 하루의 피로를 방 안에서 풀어보세요.</p>
           <dl class="spec"><dt>침대</dt><dd>킹사이즈 시몬스 더블 1</dd><dt>인원</dt><dd>최대 2명</dd></dl>
           <ul class="amen"><li>편백 건식 사우나</li><li>냉·난방기</li><li>스타일러</li><li>헤어드라이어</li><li>전기포트</li><li>사이드테이블</li><li>통합 OTT</li><li>웰컴드링크</li></ul>
+          <a class="btn btn-sage room-book" data-book data-room="sa" href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer" aria-label="시그니처 딥 사우나 네이버 예약하기">이 객실 예약하기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -705,6 +721,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
           <p>킹사이즈 더블 침대와 슈퍼싱글 침대를 함께 둔 객실. 가족이나 동료와 함께하는 일정에 알맞습니다.</p>
           <dl class="spec"><dt>침대</dt><dd>킹사이즈 시몬스 더블 1 + 슈퍼싱글 1</dd><dt>인원</dt><dd>최대 3명</dd></dl>
           <ul class="amen"><li>냉·난방기</li><li>스타일러</li><li>헤어드라이어</li><li>전기포트</li><li>사이드테이블</li><li>통합 OTT</li><li>웰컴드링크</li></ul>
+          <a class="btn btn-sage room-book" data-book data-room="tw" href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer" aria-label="시그니처 트윈 네이버 예약하기">이 객실 예약하기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -719,6 +736,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
           <p>일을 마무리하고 여유 있게 씻고 쉬는 하루를 위한 객실. 비데가 갖춰진 욕실과 넉넉한 침대를 갖췄습니다.</p>
           <dl class="spec"><dt>침대</dt><dd>킹사이즈 시몬스 더블 1</dd><dt>인원</dt><dd>최대 2명</dd></dl>
           <ul class="amen"><li>냉·난방기</li><li>비데</li><li>스타일러</li><li>헤어드라이어</li><li>전기포트</li><li>사이드테이블</li><li>통합 OTT</li><li>웰컴드링크</li></ul>
+          <a class="btn btn-sage room-book" data-book data-room="wb" href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer" aria-label="워크 앤 바스 네이버 예약하기">이 객실 예약하기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -1520,11 +1538,12 @@ a.call:hover { background: var(--ink); color: var(--paper); }
   <section class="booking" id="booking" aria-labelledby="book-title">
     <div class="wrap">
       <div class="sec-head">
-        <p class="label">Naver Place</p>
+        <p class="label">Reservation · Naver</p>
         <h2 id="book-title">네이버에서 만나는 소도호텔</h2>
-        <p class="lede">객실 사진과 방문 후기, 실시간 예약까지 네이버플레이스에서 한 번에 확인하세요.</p>
+        <p class="lede">원하는 날짜와 객실을 골라 네이버 예약으로 바로 예약하시거나, 사진과 방문 후기를 네이버플레이스에서 확인하세요.</p>
       </div>
-      <div class="book-grid book-single">
+      <div class="book-grid" style="grid-template-columns:repeat(2,1fr)">
+        <a class="book book-naver" data-book href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer"><div><b>네이버 예약하기</b><span>날짜·객실 선택 후 바로 예약</span></div><i aria-hidden="true">↗</i></a>
         <a class="book" href="https://naver.me/GDQCZr4M" target="_blank" rel="noopener noreferrer"><div><b>네이버플레이스 바로가기</b><span>파주 소도호텔 앤 커먼즈 · 경기 파주시 원앙길 8-8</span></div><i aria-hidden="true">↗</i></a>
       </div>
     </div>
@@ -1673,6 +1692,32 @@ a.call:hover { background: var(--ink); color: var(--paper); }
   });
   more.addEventListener("click", function () { limit += STEP; apply(true); });
   apply();
+})();
+</script>
+<a class="fab-book" id="fab-book" data-book href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer" aria-label="네이버 예약하기">예약하기 <span aria-hidden="true">↗</span></a>
+<script>
+/* 네이버 예약: PC에서는 팝업 창, 모바일에서는 새 탭(네이버 앱 연결) */
+(function () {
+  var desktop = window.matchMedia('(min-width: 821px) and (pointer: fine)');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-book]');
+    if (!a || !desktop.matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var w = 480, h = Math.min(880, screen.availHeight - 40);
+    var left = Math.max(0, (screen.availWidth - w) / 2 + (screen.availLeft || 0));
+    var top = Math.max(0, (screen.availHeight - h) / 2 + (screen.availTop || 0));
+    var win = window.open(a.href, 'sodoNaverBooking', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    if (win) { e.preventDefault(); win.focus(); }
+  });
+  var fab = document.getElementById('fab-book');
+  var hide = [document.getElementById('booking')].filter(Boolean);
+  if (fab && 'IntersectionObserver' in window) {
+    var seen = new Set();
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { en.isIntersecting ? seen.add(en.target) : seen.delete(en.target); });
+      fab.classList.toggle('is-hidden', seen.size > 0);
+    }, { threshold: 0.15 });
+    hide.forEach(function (el) { io.observe(el); });
+  }
 })();
 </script>
 </body>
