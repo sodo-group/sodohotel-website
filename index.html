@@ -454,11 +454,11 @@ a.call:hover { background: var(--ink); color: var(--paper); }
 
 
 /* reviews */
-.reviews { background: var(--paper-2); overflow: hidden; }
+.reviews { background: var(--paper); overflow: hidden; }
 .rv-top { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: end; }
 .rv-top .sec-head { margin-bottom: 0; }
 .rv-scores { display: flex; gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
-.rv-score { background: var(--paper-2); padding: 20px 26px; display: grid; gap: 4px; min-width: 150px; }
+.rv-score { background: var(--paper); padding: 20px 26px; display: grid; gap: 4px; min-width: 150px; }
 .rv-score b { font-family: var(--display); font-weight: 400; font-size: clamp(36px, 4vw, 48px); line-height: 1; color: var(--sage); }
 .rv-score small { font-size: .4em; color: var(--muted); margin-left: 2px; }
 .rv-score span { font-size: 12.5px; color: var(--muted); }
@@ -477,7 +477,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
 .rv-spot.is-paused .rv-dot.is-on i::after { animation-play-state: paused; }
 @keyframes rvfill { to { transform: scaleX(1); } }
 .rv-tags { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-.rv-tags li { padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; font-size: 13.5px; background: var(--paper); }
+.rv-tags li { padding: 8px 14px; border: 1px solid var(--rule); border-radius: 999px; font-size: 13.5px; background: var(--paper-2); }
 .rv-tags b { color: var(--sage); margin-left: 4px; font-variant-numeric: tabular-nums; }
 .rv-marquee { margin-top: clamp(48px, 6vw, 80px); display: grid; gap: 18px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 .rv-row { overflow: hidden; }
@@ -485,7 +485,7 @@ a.call:hover { background: var(--ink); color: var(--paper); }
 .rv-rev .rv-track { animation-direction: reverse; animation-duration: 100s; }
 .rv-marquee:hover .rv-track, .rv-marquee:focus-within .rv-track { animation-play-state: paused; }
 @keyframes rvscroll { to { transform: translateX(calc(-50% - 9px)); } }
-.rv-card { margin: 0; width: clamp(270px, 28vw, 360px); flex: none; display: grid; grid-template-rows: auto 1fr auto; gap: 14px; padding: 24px; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; transition: transform .25s, box-shadow .25s; }
+.rv-card { margin: 0; width: clamp(270px, 28vw, 360px); flex: none; display: grid; grid-template-rows: auto 1fr auto; gap: 14px; padding: 24px; background: var(--paper-2); border: 1px solid var(--rule); border-radius: 4px; transition: transform .25s, box-shadow .25s; }
 .rv-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(0,0,0,.08); }
 .rv-stars { color: var(--oak); letter-spacing: 3px; font-size: 14px; }
 .rv-card blockquote { margin: 0; font-size: 15px; line-height: 1.75; color: var(--ink); }
@@ -1520,6 +1520,68 @@ a.call:hover { background: var(--ink); color: var(--paper); }
     </div>
   </section>
 
+  <section class="reviews" id="reviews" aria-labelledby="rv-title">
+    <div class="wrap">
+      <div class="rv-top">
+        <div class="sec-head">
+          <p class="label">Guest Reviews</p>
+          <h2 id="rv-title">머물다 간 분들이<br>먼저 말해 주었습니다</h2>
+          <p class="lede">여기어때와 야놀자에 남겨진 실제 투숙 후기 가운데 베스트 리뷰를 골라 옮겼습니다.</p>
+        </div>
+        <div class="rv-scores">
+          <div class="rv-score"><b>9.8<small>/10</small></b><span>여기어때 · 85개 평가</span></div>
+          <div class="rv-score"><b>4.8<small>/5</small></b><span>야놀자 · 1,337개 후기</span></div>
+        </div>
+      </div>
+
+      <div class="rv-spot" aria-roledescription="carousel" aria-label="대표 후기">
+        <span class="rv-qmark" aria-hidden="true">“</span>
+        <ul class="rv-slides" aria-live="polite"><li class="rv-slide is-on"><p>“한달이면 적게는 4번 많게는 6번 정도를 호텔, 모텔 이용하는데. 올해 들어 베스트 1등이네요. 남편은 첫날 싸우나 하고 퇴실 전에 싸우나 하고 넘 좋아 하더라구요.”</p><span>캣츠나* · 시그니처 딥 사우나 · 야놀자</span></li><li class="rv-slide"><p>“깨끗하고 방음 잘 되고 시설도 신식이라 그냥 서울 고급 호텔 같아요. 나만 알고 싶을 정도예요.”</p><span>공감하고* · 시그니처 딥 사우나 · 여기어때</span></li><li class="rv-slide"><p>“파주 갈 때마다 이 숙소만 갑니다!! 구스 침구 진짜 좋은데 이 가격은 진짜 말도 안 되고요. 인테리어도 미감 미쳤어요!!”</p><span>호두1* · 디럭스 에센셜 · 야놀자</span></li><li class="rv-slide"><p>“호캉스 좋아해서 일년에 10번 이상 5성급 호텔을 주로 가는데, 룸 퀄리티가 생각했던 것보다 엄청납니다. 훌륭한 청결 상태, 친절함, 편안한 침구류 퀄리티 👍👍”</p><span>처음처럼* · 시그니처 트윈 · 여기어때</span></li><li class="rv-slide"><p>“목적은 사우나 토토노이인데, 핀란드식이라 뢰일뤼까지 가능하니 안 올 이유가 없네요. 피로 다 풀고 투명피부 얻었어요.”</p><span>창의적이고* · 시그니처 딥 사우나 · 여기어때</span></li></ul>
+        <div class="rv-dots"><button type="button" class="rv-dot is-on" aria-label="1번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="2번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="3번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="4번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="5번째 후기"><i></i></button></div>
+      </div>
+
+      <ul class="rv-tags" aria-label="야놀자 투숙객이 꼽은 특징 (67명 참여)">
+        <li>객실이 깨끗해요 <b>59</b></li><li>고객 응대가 친절해요 <b>52</b></li><li>냄새 걱정 없어요 <b>41</b></li><li>욕실이 깨끗해요 <b>37</b></li><li>냉난방이 잘 돼요 <b>27</b></li><li>방음이 잘 돼요 <b>20</b></li>
+      </ul>
+    </div>
+
+    <div class="rv-marquee" aria-label="투숙 후기 모음">
+      <div class="rv-row"><div class="rv-track"><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>한달이면 적게는 4번 많게는 6번 정도를 호텔, 모텔 이용하는데. <mark>올해 들어 베스트 1등</mark>이네요. 남편은 첫날 싸우나 하고 퇴실 전에 싸우나 하고 넘 좋아 하더라구요.</blockquote><figcaption><b>캣츠나*</b><span>시그니처 딥 사우나 · 가족과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>파주 갈 때마다 <mark>이 숙소만 갑니다</mark>!! 구스 침구 진짜 좋은데 이 가격은 진짜 말도 안 되고요. 인테리어도 미감 미쳤어요!!</blockquote><figcaption><b>호두1*</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>업무 때문에 호텔 생활을 자주 하는데, 서울 경기 권역에서 이 정도 호텔이면 근처 오게 되면 무조건 숙박하고 갈 <mark>즐겨찾기 숙소</mark>가 될 거 같습니다.</blockquote><figcaption><b>우주의*</b><span>디럭스 에센셜 · 가족과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>호캉스 좋아해서 일년에 10번 이상 5성급 호텔을 주로 가는데, 룸 퀄리티가 <mark>생각했던 것보다 엄청납니다</mark>. 훌륭한 청결 상태, 친절함, 편안한 침구류 퀄리티 👍👍</blockquote><figcaption><b>처음처럼*</b><span>시그니처 트윈</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>방 안에 개별 사우나 시설이 마련되어 있어 <mark>남 눈치 보지 않고</mark> 단독으로 따뜻하게 땀을 빼며 힐링하기에 최적의 공간입니다.</blockquote><figcaption><b>일흔일곱*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>금촌 숙소 중에 여기가 <mark>제일 깔끔하고 좋은</mark> 것 같아요. 깨끗한 객실에서 편히 쉬고 싶다 하시면 여기 추천합니당.</blockquote><figcaption><b>양양아****</b><span>디럭스 에센셜</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>방에서 꿉꿉한 냄새 안 나고 에어컨도 깨끗한 곳이 잘 없는데 여긴 다 괜찮아서 만족했습니다. <mark>다음 파주 출장 때</mark> 다시 올게요.</blockquote><figcaption><b>lovely*</b><span>디럭스 에센셜 · 출장</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>침대가 너무 좋아요. 못 일어날 뻔했어요. <mark>천국 갔다 온 느낌</mark>이에요.</blockquote><figcaption><b>호락호락*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>객실이 정말 깨끗하고 화장실도 욕조와 샤워하는 칸 나눠져 있고 프론트도 친절하셔서 정말 좋은 추억이 되었어요. <mark>리뷰 잘 안 남기는데</mark> 너무 좋았어서 후기 남깁니다.</blockquote><figcaption><b>호야후***</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure></div></div>
+      <div class="rv-row rv-rev"><div class="rv-track"><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>룸 컨디션조차 <mark>어제 완공된 수준</mark>으로 깔끔하고 너무 만족했습니다! 잠자리가 바뀌면 잘 못 자는 성격인데도 눈 감았다 뜨니 아침이었습니다!</blockquote><figcaption><b>수밍*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>깨끗하고 방음 잘 되고 시설도 신식이라 그냥 <mark>서울 고급 호텔 같아요</mark>. 나만 알고 싶을 정도예요.</blockquote><figcaption><b>공감하고*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>프라이빗 사우나 처음 사용해 보는데 <mark>이보다 좋을 수는 없습니다</mark>! 다음번 파주 방문 때도 무조건 여기입니다!</blockquote><figcaption><b>ssujj*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote><mark>벌써 세 번째 방문</mark>이에요! 주변에서 데이트하게 되면 다른 곳 찾아보지도 않고 그냥 여기로 예약하게 되네요. 이솝 핸드바도 너무 좋아요.</blockquote><figcaption><b>Nav***</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>여자친구랑 기념일인데 서울로 넘어가긴 어려워서 찾다가 예약했어요. 서울에서도 이만한 고급진 분위기를 경험 못 해 봤어서 <mark>새로운 추억</mark>으로 남았어요.</blockquote><figcaption><b>41866*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>목적은 사우나 토토노이인데, 핀란드식이라 뢰일뤼까지 가능하니 <mark>안 올 이유가 없네요</mark>. 피로 다 풀고 투명피부 얻었어요.</blockquote><figcaption><b>창의적이고*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>리모델링 전에도 자주 갔었는데 리모델링하니까 <mark>더 세련된 느낌</mark>이 있는 것 같아요! 냄새에 민감한 편인데 아무 냄새 안 나서 좋았습니다.</blockquote><figcaption><b>Moo****</b><span>디럭스 에센셜</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>슬리퍼를 소독해서 비닐백에 포장된 상태로 제공하는 곳은 처음 봤어요! 그리고 여기서 <mark>최고 감동</mark>받은 것은 조식이 진짜 맛있어요.</blockquote><figcaption><b>I*****</b><span>디럭스 에센셜 · 출장</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>친절함과 청결함, 편안함까지 <mark>삼박자를 모두 갖춘</mark> 숙소였어요. 다음 파주 여행 때도 고민 없이 다시 방문하고 싶은 곳이에요!</blockquote><figcaption><b>산적*</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-y">여기어때</i></figcaption></figure></div></div>
+    </div>
+
+    <div class="wrap rv-foot">
+      <p>후기는 원문 일부를 발췌했으며 맞춤법만 다듬었습니다. 닉네임은 각 사이트 표기대로 일부 가렸습니다. 평점은 2026년 12월 기준입니다.</p>
+      <a class="btn btn-sage rv-cta" id="rv-cta" data-book href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer">나도 소도에서 쉬어가기 · 네이버 예약 <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">FAQ</p>
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p class="lede">방문 전에 궁금하실 만한 내용을 정리했습니다.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>금촌역에서 가까운가요?</summary><p>경의중앙선 금촌역에서 걸어서 약 4분 거리입니다. 금촌 시내 중심에 있어 식당과 편의시설을 이용하기 편하고, 대중교통으로 오셔도 이동이 짧습니다.</p></details>
+        <details class="faq-item"><summary>주차는 가능한가요?</summary><p>네, 투숙 기간 동안 무료로 주차할 수 있으며 발렛 서비스도 제공합니다. 차량으로 오셔도 주차 걱정 없이 머무실 수 있습니다.</p></details>
+        <details class="faq-item"><summary>체크인과 체크아웃 시간은 어떻게 되나요?</summary><p>체크인은 16:00, 체크아웃은 12:00입니다. 시간 조정이 필요하시면 대표전화 031-949-1583으로 문의해 주세요.</p></details>
+        <details class="faq-item"><summary>객실 종류는 어떻게 나뉘나요?</summary><p>기본 구성의 소도 디럭스 에센셜, 객실 안에 사우나가 있는 소도 시그니처 딥 사우나, 최대 3명까지 머물 수 있는 소도 시그니처 트윈, 비데를 갖춘 소도 워크 앤 바스까지 네 가지입니다. 투숙 인원과 목적에 맞게 골라 주세요.</p></details>
+        <details class="faq-item"><summary>사우나가 있는 객실이 있나요?</summary><p>시그니처 딥 사우나 객실에는 객실 안에 편백나무 건식 사우나가 있습니다. 금촌에서 사우나 객실을 찾으신다면 이 객실을 선택해 주세요.</p></details>
+        <details class="faq-item"><summary>객실 인원을 넘으면 추가요금이 있나요?</summary><p>기준 인원을 초과하면 1인당 20,000원의 추가요금이 있습니다. 객실마다 기준 인원과 최대 인원이 다르니, 예약 전에 객실별 조건을 확인해 주세요.</p></details>
+        <details class="faq-item"><summary>객실 종류별 요금은 얼마나 차이 나나요?</summary><p>요금은 투숙 날짜와 요일, 예약 상품에 따라 달라집니다. 같은 날짜·인원·조식 조건으로 각 객실의 최종 금액을 비교해 보시거나, 직통전화 010-8408-2036으로 문의하시면 안내해 드립니다.</p></details>
+        <details class="faq-item"><summary>출장 고객용 연박 상품을 하루만 묵어도 이용할 수 있나요?</summary><p>연박 상품은 2박 이상 연속으로 숙박하실 때 적용되며, 1박에는 적용되지 않습니다. 연박 기간과 객실 수에 따라 금액이 달라지니 직통전화 010-8408-2036으로 프런트에 문의해 주세요.</p></details>
+        <details class="faq-item"><summary>조식은 객실 요금에 포함되어 있나요?</summary><p>예약 상품에 ‘조식 포함’ 표시가 있다면 포함입니다. 표시가 없다면 1인 10,000원에 별도로 이용하실 수 있습니다. 조식은 07:00–09:00에 한식 위주로 스프·샐러드·모닝빵과 함께 제공되며, 매주 일요일은 운영하지 않습니다.</p></details>
+        <details class="faq-item"><summary>조식은 당일에도 신청할 수 있나요?</summary><p>식재료 준비를 위해 투숙 전날까지 미리 신청해 주시는 것이 원칙입니다. 다만 소수 인원은 당일 신청도 가능하니 프런트에 문의해 주세요. 매주 일요일은 조식을 운영하지 않습니다.</p></details>
+        <details class="faq-item"><summary>별관 소도 커먼즈는 투숙객만 이용할 수 있나요?</summary><p>아니요, 소도 커먼즈는 숙박 여부와 관계없이 누구나 이용할 수 있는 공간입니다. 투숙객은 카페·레스토랑·루프탑·회의실을 체크인 전후 시간에도 편하게 활용하실 수 있습니다.</p></details>
+        <details class="faq-item"><summary>파주 출장 숙소로 이용하기 좋은가요?</summary><p>LG디스플레이 파주 단지까지 차량으로 약 10~15분입니다. 별관 소도 커먼즈의 회의실과 본관의 공용 PC·세탁실·스팀다리미를 이용할 수 있고, 07:00부터 조식(일요일 휴무)을 제공해 금촌 출장·비즈니스 숙박에 알맞습니다.</p></details>
+        <details class="faq-item"><summary>킨텍스 행사 참석 중에 머물기에도 괜찮나요?</summary><p>고양 킨텍스까지 차량으로 약 25분 거리입니다. 행사 일정 전후로 머무는 숙소로 이용하기 좋습니다.</p></details>
+        <details class="faq-item"><summary>커플이나 가족 여행 숙소로도 괜찮나요?</summary><p>모든 객실에 킹사이즈 시몬스 침대와 통합 OTT를 갖췄고, 시그니처 트윈은 최대 3명까지 머물 수 있습니다. 카페·레스토랑·루프탑이 있는 소도 커먼즈에서 파주 데이트나 가족여행의 하루를 편하게 마무리하세요.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section id="location" aria-labelledby="loc-title">
     <div class="wrap">
       <div class="sec-head">
@@ -1556,68 +1618,6 @@ a.call:hover { background: var(--ink); color: var(--paper); }
           </ul>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="faq" id="faq" aria-labelledby="faq-title">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="label">FAQ</p>
-        <h2 id="faq-title">자주 묻는 질문</h2>
-        <p class="lede">방문 전에 궁금하실 만한 내용을 정리했습니다.</p>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item"><summary>금촌역에서 가까운가요?</summary><p>경의중앙선 금촌역에서 걸어서 약 4분 거리입니다. 금촌 시내 중심에 있어 식당과 편의시설을 이용하기 편하고, 대중교통으로 오셔도 이동이 짧습니다.</p></details>
-        <details class="faq-item"><summary>주차는 가능한가요?</summary><p>네, 투숙 기간 동안 무료로 주차할 수 있으며 발렛 서비스도 제공합니다. 차량으로 오셔도 주차 걱정 없이 머무실 수 있습니다.</p></details>
-        <details class="faq-item"><summary>체크인과 체크아웃 시간은 어떻게 되나요?</summary><p>체크인은 16:00, 체크아웃은 12:00입니다. 시간 조정이 필요하시면 대표전화 031-949-1583으로 문의해 주세요.</p></details>
-        <details class="faq-item"><summary>객실 종류는 어떻게 나뉘나요?</summary><p>기본 구성의 소도 디럭스 에센셜, 객실 안에 사우나가 있는 소도 시그니처 딥 사우나, 최대 3명까지 머물 수 있는 소도 시그니처 트윈, 비데를 갖춘 소도 워크 앤 바스까지 네 가지입니다. 투숙 인원과 목적에 맞게 골라 주세요.</p></details>
-        <details class="faq-item"><summary>사우나가 있는 객실이 있나요?</summary><p>시그니처 딥 사우나 객실에는 객실 안에 편백나무 건식 사우나가 있습니다. 금촌에서 사우나 객실을 찾으신다면 이 객실을 선택해 주세요.</p></details>
-        <details class="faq-item"><summary>객실 인원을 넘으면 추가요금이 있나요?</summary><p>기준 인원을 초과하면 1인당 20,000원의 추가요금이 있습니다. 객실마다 기준 인원과 최대 인원이 다르니, 예약 전에 객실별 조건을 확인해 주세요.</p></details>
-        <details class="faq-item"><summary>객실 종류별 요금은 얼마나 차이 나나요?</summary><p>요금은 투숙 날짜와 요일, 예약 상품에 따라 달라집니다. 같은 날짜·인원·조식 조건으로 각 객실의 최종 금액을 비교해 보시거나, 직통전화 010-8408-2036으로 문의하시면 안내해 드립니다.</p></details>
-        <details class="faq-item"><summary>출장 고객용 연박 상품을 하루만 묵어도 이용할 수 있나요?</summary><p>연박 상품은 2박 이상 연속으로 숙박하실 때 적용되며, 1박에는 적용되지 않습니다. 연박 기간과 객실 수에 따라 금액이 달라지니 직통전화 010-8408-2036으로 프런트에 문의해 주세요.</p></details>
-        <details class="faq-item"><summary>조식은 객실 요금에 포함되어 있나요?</summary><p>예약 상품에 ‘조식 포함’ 표시가 있다면 포함입니다. 표시가 없다면 1인 10,000원에 별도로 이용하실 수 있습니다. 조식은 07:00–09:00에 한식 위주로 스프·샐러드·모닝빵과 함께 제공되며, 매주 일요일은 운영하지 않습니다.</p></details>
-        <details class="faq-item"><summary>조식은 당일에도 신청할 수 있나요?</summary><p>식재료 준비를 위해 투숙 전날까지 미리 신청해 주시는 것이 원칙입니다. 다만 소수 인원은 당일 신청도 가능하니 프런트에 문의해 주세요. 매주 일요일은 조식을 운영하지 않습니다.</p></details>
-        <details class="faq-item"><summary>별관 소도 커먼즈는 투숙객만 이용할 수 있나요?</summary><p>아니요, 소도 커먼즈는 숙박 여부와 관계없이 누구나 이용할 수 있는 공간입니다. 투숙객은 카페·레스토랑·루프탑·회의실을 체크인 전후 시간에도 편하게 활용하실 수 있습니다.</p></details>
-        <details class="faq-item"><summary>파주 출장 숙소로 이용하기 좋은가요?</summary><p>LG디스플레이 파주 단지까지 차량으로 약 10~15분입니다. 별관 소도 커먼즈의 회의실과 본관의 공용 PC·세탁실·스팀다리미를 이용할 수 있고, 07:00부터 조식(일요일 휴무)을 제공해 금촌 출장·비즈니스 숙박에 알맞습니다.</p></details>
-        <details class="faq-item"><summary>킨텍스 행사 참석 중에 머물기에도 괜찮나요?</summary><p>고양 킨텍스까지 차량으로 약 25분 거리입니다. 행사 일정 전후로 머무는 숙소로 이용하기 좋습니다.</p></details>
-        <details class="faq-item"><summary>커플이나 가족 여행 숙소로도 괜찮나요?</summary><p>모든 객실에 킹사이즈 시몬스 침대와 통합 OTT를 갖췄고, 시그니처 트윈은 최대 3명까지 머물 수 있습니다. 카페·레스토랑·루프탑이 있는 소도 커먼즈에서 파주 데이트나 가족여행의 하루를 편하게 마무리하세요.</p></details>
-      </div>
-    </div>
-  </section>
-
-<section class="reviews" id="reviews" aria-labelledby="rv-title">
-    <div class="wrap">
-      <div class="rv-top">
-        <div class="sec-head">
-          <p class="label">Guest Reviews</p>
-          <h2 id="rv-title">머물다 간 분들이<br>먼저 말해 주었습니다</h2>
-          <p class="lede">여기어때와 야놀자에 남겨진 실제 투숙 후기 가운데 베스트 리뷰를 골라 옮겼습니다.</p>
-        </div>
-        <div class="rv-scores">
-          <div class="rv-score"><b>9.8<small>/10</small></b><span>여기어때 · 85개 평가</span></div>
-          <div class="rv-score"><b>4.8<small>/5</small></b><span>야놀자 · 1,337개 후기</span></div>
-        </div>
-      </div>
-
-      <div class="rv-spot" aria-roledescription="carousel" aria-label="대표 후기">
-        <span class="rv-qmark" aria-hidden="true">“</span>
-        <ul class="rv-slides" aria-live="polite"><li class="rv-slide is-on"><p>“한달이면 적게는 4번 많게는 6번 정도를 호텔, 모텔 이용하는데. 올해 들어 베스트 1등이네요. 남편은 첫날 싸우나 하고 퇴실 전에 싸우나 하고 넘 좋아 하더라구요.”</p><span>캣츠나* · 시그니처 딥 사우나 · 야놀자</span></li><li class="rv-slide"><p>“깨끗하고 방음 잘 되고 시설도 신식이라 그냥 서울 고급 호텔 같아요. 나만 알고 싶을 정도예요.”</p><span>공감하고* · 시그니처 딥 사우나 · 여기어때</span></li><li class="rv-slide"><p>“파주 갈 때마다 이 숙소만 갑니다!! 구스 침구 진짜 좋은데 이 가격은 진짜 말도 안 되고요. 인테리어도 미감 미쳤어요!!”</p><span>호두1* · 디럭스 에센셜 · 야놀자</span></li><li class="rv-slide"><p>“호캉스 좋아해서 일년에 10번 이상 5성급 호텔을 주로 가는데, 룸 퀄리티가 생각했던 것보다 엄청납니다. 훌륭한 청결 상태, 친절함, 편안한 침구류 퀄리티 👍👍”</p><span>처음처럼* · 시그니처 트윈 · 여기어때</span></li><li class="rv-slide"><p>“목적은 사우나 토토노이인데, 핀란드식이라 뢰일뤼까지 가능하니 안 올 이유가 없네요. 피로 다 풀고 투명피부 얻었어요.”</p><span>창의적이고* · 시그니처 딥 사우나 · 여기어때</span></li></ul>
-        <div class="rv-dots"><button type="button" class="rv-dot is-on" aria-label="1번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="2번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="3번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="4번째 후기"><i></i></button><button type="button" class="rv-dot" aria-label="5번째 후기"><i></i></button></div>
-      </div>
-
-      <ul class="rv-tags" aria-label="야놀자 투숙객이 꼽은 특징 (67명 참여)">
-        <li>객실이 깨끗해요 <b>59</b></li><li>고객 응대가 친절해요 <b>52</b></li><li>냄새 걱정 없어요 <b>41</b></li><li>욕실이 깨끗해요 <b>37</b></li><li>냉난방이 잘 돼요 <b>27</b></li><li>방음이 잘 돼요 <b>20</b></li>
-      </ul>
-    </div>
-
-    <div class="rv-marquee" aria-label="투숙 후기 모음">
-      <div class="rv-row"><div class="rv-track"><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>한달이면 적게는 4번 많게는 6번 정도를 호텔, 모텔 이용하는데. <mark>올해 들어 베스트 1등</mark>이네요. 남편은 첫날 싸우나 하고 퇴실 전에 싸우나 하고 넘 좋아 하더라구요.</blockquote><figcaption><b>캣츠나*</b><span>시그니처 딥 사우나 · 가족과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>파주 갈 때마다 <mark>이 숙소만 갑니다</mark>!! 구스 침구 진짜 좋은데 이 가격은 진짜 말도 안 되고요. 인테리어도 미감 미쳤어요!!</blockquote><figcaption><b>호두1*</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>업무 때문에 호텔 생활을 자주 하는데, 서울 경기 권역에서 이 정도 호텔이면 근처 오게 되면 무조건 숙박하고 갈 <mark>즐겨찾기 숙소</mark>가 될 거 같습니다.</blockquote><figcaption><b>우주의*</b><span>디럭스 에센셜 · 가족과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>호캉스 좋아해서 일년에 10번 이상 5성급 호텔을 주로 가는데, 룸 퀄리티가 <mark>생각했던 것보다 엄청납니다</mark>. 훌륭한 청결 상태, 친절함, 편안한 침구류 퀄리티 👍👍</blockquote><figcaption><b>처음처럼*</b><span>시그니처 트윈</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>방 안에 개별 사우나 시설이 마련되어 있어 <mark>남 눈치 보지 않고</mark> 단독으로 따뜻하게 땀을 빼며 힐링하기에 최적의 공간입니다.</blockquote><figcaption><b>일흔일곱*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>금촌 숙소 중에 여기가 <mark>제일 깔끔하고 좋은</mark> 것 같아요. 깨끗한 객실에서 편히 쉬고 싶다 하시면 여기 추천합니당.</blockquote><figcaption><b>양양아****</b><span>디럭스 에센셜</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>방에서 꿉꿉한 냄새 안 나고 에어컨도 깨끗한 곳이 잘 없는데 여긴 다 괜찮아서 만족했습니다. <mark>다음 파주 출장 때</mark> 다시 올게요.</blockquote><figcaption><b>lovely*</b><span>디럭스 에센셜 · 출장</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>침대가 너무 좋아요. 못 일어날 뻔했어요. <mark>천국 갔다 온 느낌</mark>이에요.</blockquote><figcaption><b>호락호락*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>객실이 정말 깨끗하고 화장실도 욕조와 샤워하는 칸 나눠져 있고 프론트도 친절하셔서 정말 좋은 추억이 되었어요. <mark>리뷰 잘 안 남기는데</mark> 너무 좋았어서 후기 남깁니다.</blockquote><figcaption><b>호야후***</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure></div></div>
-      <div class="rv-row rv-rev"><div class="rv-track"><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>룸 컨디션조차 <mark>어제 완공된 수준</mark>으로 깔끔하고 너무 만족했습니다! 잠자리가 바뀌면 잘 못 자는 성격인데도 눈 감았다 뜨니 아침이었습니다!</blockquote><figcaption><b>수밍*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>깨끗하고 방음 잘 되고 시설도 신식이라 그냥 <mark>서울 고급 호텔 같아요</mark>. 나만 알고 싶을 정도예요.</blockquote><figcaption><b>공감하고*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>프라이빗 사우나 처음 사용해 보는데 <mark>이보다 좋을 수는 없습니다</mark>! 다음번 파주 방문 때도 무조건 여기입니다!</blockquote><figcaption><b>ssujj*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote><mark>벌써 세 번째 방문</mark>이에요! 주변에서 데이트하게 되면 다른 곳 찾아보지도 않고 그냥 여기로 예약하게 되네요. 이솝 핸드바도 너무 좋아요.</blockquote><figcaption><b>Nav***</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>여자친구랑 기념일인데 서울로 넘어가긴 어려워서 찾다가 예약했어요. 서울에서도 이만한 고급진 분위기를 경험 못 해 봤어서 <mark>새로운 추억</mark>으로 남았어요.</blockquote><figcaption><b>41866*</b><span>디럭스 에센셜</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>목적은 사우나 토토노이인데, 핀란드식이라 뢰일뤼까지 가능하니 <mark>안 올 이유가 없네요</mark>. 피로 다 풀고 투명피부 얻었어요.</blockquote><figcaption><b>창의적이고*</b><span>시그니처 딥 사우나</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>리모델링 전에도 자주 갔었는데 리모델링하니까 <mark>더 세련된 느낌</mark>이 있는 것 같아요! 냄새에 민감한 편인데 아무 냄새 안 나서 좋았습니다.</blockquote><figcaption><b>Moo****</b><span>디럭스 에센셜</span><i class="rv-src rv-n">야놀자</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>슬리퍼를 소독해서 비닐백에 포장된 상태로 제공하는 곳은 처음 봤어요! 그리고 여기서 <mark>최고 감동</mark>받은 것은 조식이 진짜 맛있어요.</blockquote><figcaption><b>I*****</b><span>디럭스 에센셜 · 출장</span><i class="rv-src rv-y">여기어때</i></figcaption></figure><figure class="rv-card"><span class="rv-stars" aria-label="별점 만점">★★★★★</span><blockquote>친절함과 청결함, 편안함까지 <mark>삼박자를 모두 갖춘</mark> 숙소였어요. 다음 파주 여행 때도 고민 없이 다시 방문하고 싶은 곳이에요!</blockquote><figcaption><b>산적*</b><span>디럭스 에센셜 · 연인과 함께</span><i class="rv-src rv-y">여기어때</i></figcaption></figure></div></div>
-    </div>
-
-    <div class="wrap rv-foot">
-      <p>후기는 원문 일부를 발췌했으며 맞춤법만 다듬었습니다. 닉네임은 각 사이트 표기대로 일부 가렸습니다. 평점은 2026년 12월 기준입니다.</p>
-      <a class="btn btn-sage rv-cta" id="rv-cta" data-book href="https://booking.naver.com/booking/3/bizes/1692865" target="_blank" rel="noopener noreferrer">나도 소도에서 쉬어가기 · 네이버 예약 <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 </main>
